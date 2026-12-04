@@ -17,16 +17,42 @@ Actors: Car drivers, parking operators, system administrators, the payment provi
 Environment: Web application and native mobile application (iOS and Android).
 Constraints: Needs to interface with a third-party payment processing tool and a map/navigation API. Needs to be compliant with the city's parking guidelines and the PCI-DSS standards for payment transactions. Delivery must fit within the semester time-frame.
 Assumptions: The actors have internet connection either via WiFi or mobile data. The garages will provide an occupation feed to the platform using a sensor, camera, or manual input from the operator.
-3. Functional and Nonfunctional Requirement
-Functional 
-- The system shall let drivers to register and login securely
-- The system shall let drivers to reset their passwords
-- The system shall let drivers search for parking based on their destination
-- The system shall allow a System Administrator to suspend, restore and edit user accounts.
-- The system shall allow a Parking Operator to enter occupancy counts manually when the live occupancy feed is unavailable, and shall mark those counts as manual on the dashboard and to drivers
-Non-Functional
-- The system shall provide every instructions to get to the parking space ( turn-by-turn navigation)
-- The system shall let operators set and adjust pricing 
+
+3. Functional and Nonfunctional Requirements
+
+Functional requirements
+
+| ID | Requirement | Use case |
+|---|---|---|
+| FR1 | Users can securely register and authenticate within the system. | UC-01, UC-02 |
+| FR2 | Users can click a reset password link that is emailed to them in order to reset their password. | UC-03 |
+| FR3 | Users can search for parking locations by address or ZIP code. | UC-04 |
+| FR4 | Users can view a map that displays surrounding parking facilities together with real-time parking information. | UC-05 |
+| FR5 | Users can book parking for a specified period of time. | UC-06 |
+| FR6 | Users can cancel a future booking within the allowed time frame. | UC-07 |
+| FR7 | Users can use an embedded payment method to pay for a parking booking. | UC-08 |
+| FR8 | Users can access and print or email booking receipts. | UC-09 |
+| FR9 | Users receive notification messages about booking confirmations, expiry dates and updates. | UC-10 |
+| FR10 | Users are provided with step-by-step directions to a pre-booked parking facility using the mapping functionality. | UC-11 |
+| FR11 | Operators can define and amend pricing rates for hourly, daily and event periods. | UC-12 |
+| FR12 | Operators can see real-time information about parking occupancy. | UC-13 |
+| FR13 | Operators can analyze historical data to generate parking and usage statistics for a defined period. | UC-14 |
+| FR14 | Operators can add, amend and disable parking facility information, including opening times and facilities. | UC-15 |
+| FR15 | Admins can issue refunds for cancelled or challenged bookings through the payment method. | UC-16 |
+| FR16 | A System Administrator can disable, enable and amend user accounts. | UC-17 |
+| FR17 | A Parking Operator can manually input parking occupancy information where there is no real-time data source. These counts are labeled as manual on both the operator and user dashboards. | UC-18 |
+
+Non-functional requirements
+
+| ID | Requirement |
+|---|---|
+| NFR1 | Search and login functionality must operate in less than 2 seconds. |
+| NFR2 | Card information must be processed by the payment processor in accordance with PCI-DSS standards. Full card details must not be stored. |
+| NFR3 | Information must be securely encrypted. Access must be restricted according to user type (driver, operator and admin). |
+| NFR4 | The platform must be available for 99.5% of each month, excluding scheduled periods of maintenance. |
+| NFR5 | Live availability statistics must be updated every 30 seconds. |
+| NFR6 | The web application should function on current browsers. The mobile application must be compatible with iOS and Android. |
+
 4. User Case
 UC-01: Registration of User Account
 Actor: Driver
