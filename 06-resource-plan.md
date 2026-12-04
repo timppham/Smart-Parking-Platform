@@ -1,6 +1,6 @@
 # 6. Resource and Cost Management: Smart Parking Platform
 
-An unlimited budget can be set for the project brief. The total cost of this approach will be incurred in any case, so there will be some ground for comparison during the process of project development.
+The project has a fixed budget of $488,336, including a 15% contingency. The plan is built from roles, hours and rates, and actual costs are compared against it during development.
 
 # 6.1 Roles and Resources
 

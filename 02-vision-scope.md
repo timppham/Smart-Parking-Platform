@@ -5,7 +5,7 @@ This is client-driven, not market-driven — acquired through a city RFP, not a 
 
 2.2 About Software Corp
 
-A fictitious software studio operating with unlimited theoretical budget, structured around six teams: Mobile Application, Web Application, Backend/API, Mapping & Location Services, Payment Integration, and QA/Testing — enough to take the project end to end.
+A fictitious software studio working to a fixed project budget of $488,336, structured around six teams: Mobile Application, Web Application, Backend/API, Mapping & Location Services, Payment Integration, and QA/Testing — enough to take the project end to end.
 
 2.3 Project Overview
 
